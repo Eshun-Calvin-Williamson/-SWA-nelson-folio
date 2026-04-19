@@ -1,0 +1,244 @@
+/* ============================================
+   Base & Global
+=========================================== */
+.solution-page {
+  background: #0a0f1c;
+  color: #e0e7ff;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+/* ============================================
+   Hero Section
+=========================================== */
+.hardware-hero {
+  min-height: 60vh;
+  height: auto;
+  padding: 8rem 1.5rem 6rem;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+              url('/images/cloud.jpg') center/cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-overlay {
+  max-width: 920px;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.2rem, 7vw, 3.8rem);
+  font-weight: 800;
+  color: #c3d7ff;
+  margin-bottom: 1.2rem;
+  line-height: 1.1;
+}
+
+.hero-content p {
+  font-size: clamp(1.1rem, 3.2vw, 1.35rem);
+  color: #a0b0d0;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   Feature Sections (Security, Smart Home, etc.)
+=========================================== */
+.feature-section {
+  padding: 4rem 1.25rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+
+
+/* Image container */
+.feature-image-container {
+  height: 320px;
+  min-height: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  background: #1a2338;
+}
+
+.placeholder-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Content */
+.feature-content h2 {
+  font-size: clamp(1.9rem, 5.5vw, 2.6rem);
+  font-weight: 700;
+  color: #c3d7ff;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.feature-content > p {
+  font-size: 1.1rem;
+  color: #a0b0d0;
+  margin-bottom: 2rem;
+  max-width: 680px;
+}
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  border-radius: 999px;
+  padding: 0.7rem 1.4rem;
+  font-weight: 600;
+  color: #60a5fa;
+  margin-bottom: 1.6rem;
+  font-size: 1.05rem;
+}
+
+.shield-icon,
+.home-icon {
+  font-size: 1.5rem;
+}
+
+.feature-list h3 {
+  font-size: 1.35rem;
+  color: #8ab4ff;
+  margin: 2rem 0 1rem;
+  font-weight: 600;
+}
+
+.feature-list ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.feature-list li {
+  font-size: 1.05rem;
+  color: #d0d8ff;
+  padding-left: 1.6rem;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #60a5fa;
+}
+
+/* Why Box */
+.why-box {
+  background: rgba(30, 40, 70, 0.55);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 2.2rem;
+}
+
+.why-box h4 {
+  color: #60a5fa;
+  font-size: 1.25rem;
+  margin-bottom: 0.7rem;
+}
+
+.why-box p {
+  margin: 0;
+  color: #c3d7ff;
+}
+
+/* ============================================
+   Media Queries – progressive enhancement
+=========================================== */
+
+/* Small tablets & landscape phones */
+@media (min-width: 576px) {
+  .feature-section {
+    padding: 5rem 2rem;
+  }
+
+  .feature-image-container {
+    height: 380px;
+  }
+}
+
+/* Tablets / medium screens */
+@media (min-width: 768px) {
+  .hardware-hero {
+    min-height: 70vh;
+    padding: 10rem 3rem 8rem;
+  }
+
+  .feature-section {
+    padding: 6rem 3rem;
+  }
+
+  .feature-image-container {
+    height: 440px;
+  }
+
+  .feature-list ul {
+    gap: 0.9rem;
+  }
+}
+
+/* Desktop – side-by-side layout */
+@media (min-width: 992px) {
+  .feature-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+  }
+
+ 
+
+  .feature-image-container {
+    height: 480px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(3.5rem, 6vw, 4.8rem);
+  }
+
+  .feature-content > p {
+    font-size: 1.18rem;
+  }
+}
+
+/* Large desktop / wide screens */
+@media (min-width: 1200px) {
+  .feature-section {
+    padding: 8rem 2rem;
+  }
+
+  .feature-image-container {
+    height: 520px;
+  }
+
+  .feature-list li {
+    font-size: 1.1rem;
+  }
+
+  .icon-badge {
+    padding: 0.9rem 1.8rem;
+    font-size: 1.15rem;
+  }
+}

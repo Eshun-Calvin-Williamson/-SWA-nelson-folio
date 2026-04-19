@@ -1,0 +1,317 @@
+/* ============================================
+   Reset / Base
+=========================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* ============================================
+   Hero Section (img-con)
+=========================================== */
+.img-con {
+  position: relative;
+  min-height: 70vh;
+  height: auto;
+  padding: 4rem 1.5rem 6rem;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+              url('/images/matherboard.jpg') center/cover no-repeat fixed;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2.5rem;
+}
+
+.txt-h {
+  max-width: 900px;
+  width: 100%;
+}
+
+.bd-txt {
+  font-size: clamp(1.8rem, 6vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.sml-txt {
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+  font-weight: 300;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.btn-h {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.btn-h button,
+.btn-h a > button {
+  padding: 0.9rem 2.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 2px solid #0d6efd;
+  min-width: 180px;
+}
+
+.btn-h button:first-child {
+  background: white;
+  color: #0d6efd;
+}
+
+.btn-h button:last-child {
+  background: #0d6efd;
+  color: white;
+}
+
+.btn-h button:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+/* Cards below hero */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  width: 100%;
+  max-width: 1100px;
+  padding: 0 1rem;
+}
+
+.bx {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 1.3rem;
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: center;
+}
+
+.bx:hover {
+  transform: scale(1.08);
+  background: rgba(0,0,0,0.8);
+}
+
+/* ============================================
+   Priority Solutions (p-con)
+=========================================== */
+.p-con {
+  position: relative;
+  padding: 5rem 1.5rem;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+              url('/images/server.jpg') center/cover no-repeat fixed;
+  color: white;
+  text-align: center;
+}
+
+.mm-txt {
+  margin-bottom: 3.5rem;
+}
+
+.txt-pm {
+  font-size: clamp(2rem, 5.5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.txt-ps {
+  font-size: clamp(1.1rem, 2.8vw, 1.3rem);
+  font-weight: 300;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.8rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.work-1 {
+  background: rgba(0,0,0,0.55);
+  border-radius: 16px;
+  padding: 2.2rem 1.5rem;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.work-1:hover {
+  transform: scale(1.06);
+}
+
+.wk-t {
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+}
+
+.wk-t1 {
+  font-size: 1.05rem;
+  font-weight: 300;
+  opacity: 0.95;
+}
+
+/* ============================================
+   Get in Touch (i-cm)
+=========================================== */
+.i-cm {
+  position: relative;
+  padding: 5rem 1.5rem;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+              url('/images/camera-room.jpg') center/cover no-repeat fixed;
+  color: white;
+  text-align: center;
+}
+
+.i-txt-b {
+  font-size: clamp(2rem, 5.5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.i-txt-s {
+  font-size: clamp(1.1rem, 2.8vw, 1.3rem);
+  font-weight: 300;
+  max-width: 760px;
+  margin: 0 auto 3rem;
+}
+
+/* Placeholder contact grid – improve later with real icons/content */
+.c-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+.c-grid {
+  background: rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  min-height: 140px;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s;
+}
+
+.c-grid:hover {
+  transform: translateY(-8px);
+}
+
+/* Very wide placeholder box – most likely a form */
+.c-box {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.box {
+  background: rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 2.5rem;
+  min-height: 320px;
+  backdrop-filter: blur(8px);
+}
+
+/* ============================================
+   Media Queries – progressive enhancement
+=========================================== */
+
+/* Small tablets and up */
+@media (min-width: 576px) {
+  .img-con {
+    padding: 6rem 3rem 8rem;
+  }
+
+  .btn-h {
+    gap: 1.8rem;
+  }
+}
+
+/* Tablets / md */
+@media (min-width: 768px) {
+  .img-con {
+    min-height: 85vh;
+    padding: 8rem 4rem 10rem;
+  }
+
+  .txt-h {
+    position: relative;
+    bottom: auto;
+    left: auto;
+  }
+
+  .cards {
+    padding: 0 3rem;
+  }
+
+  .p-con, .i-cm {
+    padding: 7rem 4rem;
+  }
+}
+
+/* Laptop / lg */
+@media (min-width: 992px) {
+  .img-con {
+    min-height: 90vh;
+  }
+
+  .bd-txt {
+    font-size: clamp(3.2rem, 5.5vw, 4.8rem);
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .works-grid {
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  }
+}
+
+/* Desktop / xl */
+@media (min-width: 1200px) {
+  .img-con {
+    padding: 10rem 6rem 12rem;
+  }
+
+  .sml-txt {
+    font-size: 1.4rem;
+  }
+
+  .btn-h button {
+    padding: 1.1rem 2.8rem;
+    font-size: 1.15rem;
+    min-width: 220px;
+  }
+
+  .works-grid {
+    gap: 2.2rem;
+  }
+}
